@@ -1,0 +1,21 @@
+package com.example.ecommerce.model.product
+
+import androidx.compose.runtime.Immutable
+
+@Immutable
+data class Product(
+
+    val id: Int,
+    val title:String?= null,
+    val price:String?=null,
+    val description: String? = null,
+    val category:String? = null,
+    val image: String?= null,
+    val rating : Rating? = null
+
+)
+
+data class Rating(
+    val rate: Double?= null,
+    val count:Int? = null
+)
